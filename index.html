@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mesh Repair — Support</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --text: #1a1a1a;
+    --text-secondary: #5a5a5a;
+    --border: #e5e5e5;
+    --accent: #185fa5;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  .wrap {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 64px 24px 96px;
+  }
+  header {
+    margin-bottom: 48px;
+  }
+  .app-icon {
+    width: 72px;
+    height: 72px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #378ADD, #185FA5);
+    margin-bottom: 20px;
+  }
+  h1 {
+    font-size: 32px;
+    font-weight: 600;
+    margin: 0 0 8px;
+  }
+  .tagline {
+    font-size: 17px;
+    color: var(--text-secondary);
+    margin: 0;
+  }
+  h2 {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 48px 0 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+  }
+  p { font-size: 15px; color: var(--text); }
+  .contact-box {
+    background: #f5f7fa;
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin: 20px 0;
+  }
+  .contact-box a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .contact-box a:hover { text-decoration: underline; }
+  .faq-item { margin-bottom: 24px; }
+  .faq-q {
+    font-weight: 600;
+    font-size: 15px;
+    margin-bottom: 6px;
+  }
+  .faq-a {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin: 0;
+  }
+  footer {
+    margin-top: 64px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    font-size: 13px;
+    color: var(--text-secondary);
+  }
+  footer a { color: var(--text-secondary); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="app-icon"></div>
+      <h1>Mesh Repair</h1>
+      <p class="tagline">Support &amp; contact for the Mesh Repair macOS app</p>
+    </header>
+
+    <h2>Contact us</h2>
+    <p>Have a question, found a bug, or need help with a specific file? Reach out and we'll get back to you as soon as possible.</p>
+    <div class="contact-box">
+      Email: <a href="mailto:bmediastudio.vn@gmail.com">bmediastudio.vn@gmail.com</a>
+    </div>
+
+    <h2>Frequently asked questions</h2>
+
+    <div class="faq-item">
+      <div class="faq-q">What file formats does Mesh Repair support?</div>
+      <p class="faq-a">Mesh Repair currently supports STL and OBJ files. Repaired files are exported in the same format as the original.</p>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">Does Mesh Repair send my files anywhere?</div>
+      <p class="faq-a">No. All analysis and repair happens entirely on your Mac. Your files are never uploaded to a server or shared with any third party.</p>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">Why does my mesh still show errors after repair?</div>
+      <p class="faq-a">Some severely damaged meshes may require more than one repair pass, or may have errors that cannot be automatically fixed (such as missing large sections of geometry). The app will show a partial repair status and a Mesh Health Score below 100% in these cases.</p>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">What macOS version is required?</div>
+      <p class="faq-a">Mesh Repair requires macOS 13 (Ventura) or later.</p>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">I found a bug. How do I report it?</div>
+      <p class="faq-a">Email us at the address above with a description of the issue and, if possible, the file that caused it. This helps us reproduce and fix the problem faster.</p>
+    </div>
+
+    <h2>Privacy</h2>
+    <p>Mesh Repair does not collect, store, or transmit any user data or file contents. See our <a href="privacy.html">Privacy Policy</a> for full details.</p>
+
+    <footer>
+      &copy; 2026 BMedia. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
